@@ -1,0 +1,572 @@
+/*.contenedor{
+
+    background-color: aquamarine;
+    padding: 10px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+}
+  *{
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+
+
+.caja{
+
+    background-color: aliceblue;
+    font-size: 30px;
+    padding: 1px;
+    border: 3px solid red;
+    margin: 5px;
+    /* width: 400px;
+    height: 500px;*/
+   /* text-align: flex-end;
+    text-transform: capitalize;
+    text-shadow: 0 0 10px cornsilk, 0 0 20px #000000;
+    text-decoration: underline red dotted;*/
+
+
+
+    /* estilos.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    background: linear-gradient(-45deg,#ff0404,#07c1ff,#605757,#8e4d4d);
+    background-size:400% 400%;
+    animation:fondo 12s ease infinite;
+    color:white;
+}
+
+/* FONDO ANIMADO */
+
+@keyframes fondo{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* BANNER */
+
+.banner{
+    width:100%;
+    height:160px;
+    background:rgba(250, 250, 250, 0.5);
+    border-bottom:4px solid rgb(255, 0, 0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    backdrop-filter: blur(10px);
+}
+
+.logo-cobach{
+    width:210px;
+    position:absolute;
+    left:20px;
+}
+
+.titulo-banner{
+    text-align:center;
+}
+
+.titulo-banner h1{
+    font-size:38px;
+    text-shadow:0 0 20px rgb(95, 128, 128);
+}
+
+.titulo-banner p{
+    font-size:38px;
+    color:#ffffff;
+     text-shadow:0 0 20px rgb(95, 128, 128);
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+    margin-top:50px;
+    margin-bottom:100px;
+}
+
+/* LINKS */
+
+.link-caja{
+    text-decoration:none;
+    color:white;
+}
+
+/* NUEVAS ANIMACIONES */
+
+/*.caja{
+    width:750px;
+    height:100px;
+    display:flex;
+    align-items:center;
+    gap:25px;
+    padding:20px;
+    background:rgba(255,255,255,0.08);
+    border:2px solid rgba(255,255,255,0.2);
+    border-radius:0%;
+    backdrop-filter: blur(10px);
+    font-size:28px;
+    font-weight:bold;
+    position:relative;
+    overflow:hidden;
+    transition:0.5s;
+}
+
+/* EFECTO DE BRILLO */
+
+/*.caja::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.4),
+        transparent
+    );
+
+    top:0;
+    left:-100%;
+    transition:0.8s;
+}
+
+.caja:hover::before{
+    left:100%;
+}
+
+/* HOVER NUEVO */
+
+/*.caja:hover{
+    transform:
+        perspective(1000px)
+        rotateX(5deg)
+        rotateY(-5deg)
+        scale(1.05);
+
+    border:2px solid rgb(221, 9, 9);
+
+    box-shadow:
+    0 0 20px rgb(132, 51, 62),
+    0 0 40px rgba(255, 0, 0, 0.6),
+    0 0 60px rgba(145, 195, 195, 0.3);
+    background:rgba(123, 101, 101, 0);
+}
+
+/* IMAGENES */
+
+/*.caja img{
+    width:70px;
+    height:70px;
+    border-radius:20px;
+    object-fit:cover;
+
+    transition:0.5s;
+}
+
+/* ANIMACION IMAGEN */
+
+/*.caja:hover img{
+    transform:
+    rotate(360deg)
+    scale(1.2);
+
+    box-shadow:0 0 20px rgb(125, 105, 105);
+}
+
+/* BURBUJAS */
+
+.burbujas span{
+    position:fixed;
+    bottom:-100px;
+    width:30px;
+    height:30px;
+    background:rgb(238, 236, 236);
+    border-radius:50%;
+    animation:burbujas 15s linear infinite;
+}
+
+.burbujas span:nth-child(1){
+    left:10%;
+    width:40px;
+    height:40px;
+    animation-duration:12s;
+}
+
+.burbujas span:nth-child(2){
+    left:30%;
+    animation-duration:18s;
+}
+
+.burbujas span:nth-child(3){
+    left:50%;
+    width:50px;
+    height:50px;
+    animation-duration:10s;
+}
+
+.burbujas span:nth-child(4){
+    left:70%;
+    animation-duration:20s;
+}
+
+.burbujas span:nth-child(5){
+    left:90%;
+    width:60px;
+    height:60px;
+    animation-duration:15s;
+}
+
+@keyframes burbujas{
+    0%{
+        transform:translateY(0) scale(0);
+        opacity:0;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-1200px) scale(1);
+        opacity:0;
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px){
+
+    .caja{
+        width:90%;
+        font-size:20px;
+        height:auto;
+        padding:15px;
+    }
+
+    .titulo-banner h1{
+        font-size:25px;
+    }
+
+    .logo-cobach{
+        width:120px; 
+    }
+
+ }
+
+/* ========================= */
+/*        PDF IMAGEN         */
+/* ========================= */
+
+.pdf-imagen{
+
+display:flex;
+justify-content:center;
+
+margin-top:20px;
+margin-bottom:50px;
+
+}
+
+.pdf-imagen img{
+
+width:75%;
+max-width:750px;
+
+border-radius:15px;
+
+box-shadow:
+0 0 20px rgba(0,0,0,0.35);
+
+}
+/* ========================= */
+/*         TARJETAS          */
+/* ========================= */
+
+.caja{
+
+width:750px;
+
+height:100px;
+
+display:flex;
+
+align-items:center;
+
+gap:25px;
+
+padding:20px;
+
+background:rgba(255,255,255,0.08);
+
+border:2px solid rgba(255,255,255,0.18);
+
+backdrop-filter:blur(10px);
+
+font-size:28px;
+
+font-weight:bold;
+
+position:relative;
+
+overflow:hidden;
+
+transition:0.5s;
+
+color:white;
+
+box-shadow:
+0 8px 20px rgba(0,0,0,0.25);
+
+}
+
+/* ========================= */
+/*       FIGURA 1            */
+/* ========================= */
+
+.link-caja:nth-child(1) .caja{
+
+border-radius:
+0 90px
+0 90px;
+
+}
+
+/* ========================= */
+/*       FIGURA 2            */
+/* ========================= */
+
+.link-caja:nth-child(2) .caja{
+
+clip-path:polygon(
+0 0,
+100% 0,
+92% 100%,
+8% 100%
+);
+
+}
+
+/* ========================= */
+/*       FIGURA 3            */
+/* ========================= */
+
+.link-caja:nth-child(3) .caja{
+
+clip-path:polygon(
+5% 0,
+100% 0,
+95% 100%,
+0 100%
+);
+
+}
+
+/* ========================= */
+/*       FIGURA 4            */
+/* ========================= */
+
+.link-caja:nth-child(4) .caja{
+
+transform:rotate(-1deg);
+
+border-radius:50px;
+
+}
+
+/* ========================= */
+/*       FIGURA 5            */
+/* ========================= */
+
+.link-caja:nth-child(5) .caja{
+
+border-left:14px solid white;
+
+border-radius:
+0 40px
+40px 0;
+
+}
+
+/* ========================= */
+/*       FIGURA 6            */
+/* ========================= */
+
+.link-caja:nth-child(6) .caja{
+
+clip-path:polygon(
+0 0,
+95% 0,
+100% 50%,
+95% 100%,
+0 100%,
+5% 50%
+);
+
+}
+
+/* ========================= */
+/*       FIGURA 7            */
+/* ========================= */
+
+.link-caja:nth-child(7) .caja{
+
+transform:skew(-6deg);
+
+border-radius:25px;
+
+}
+
+/* ========================= */
+/*       FIGURA 8            */
+/* ========================= */
+
+.link-caja:nth-child(8) .caja{
+
+clip-path:polygon(
+0 0,
+100% 0,
+90% 100%,
+0 100%
+);
+
+}
+
+/* ========================= */
+/*       FIGURA 9            */
+/* ========================= */
+
+.link-caja:nth-child(9) .caja{
+
+border-radius:
+25px 80px
+25px 80px;
+
+}
+
+/* ========================= */
+/*       FIGURA 10           */
+/* ========================= */
+
+.link-caja:nth-child(10) .caja{
+
+transform:skew(4deg);
+
+clip-path:polygon(
+0 0,
+100% 0,
+95% 100%,
+5% 100%
+);
+
+
+
+}
+/* ========================= */
+/*      EFECTO BRILLO        */
+/* ========================= */
+
+.caja::before{
+
+content:"";
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,0.35),
+transparent
+);
+
+top:0;
+
+left:-100%;
+
+transition:0.8s;
+
+}
+
+.caja:hover::before{
+
+left:100%;
+
+}
+
+/* ========================= */
+/*          HOVER            */
+/* ========================= */
+
+.caja:hover{
+
+transform:
+translateY(-8px)
+scale(1.04);
+
+background:rgba(255,255,255,0.14);
+
+box-shadow:
+0 0 20px rgba(255,255,255,0.25),
+0 0 40px rgba(0,0,0,0.25);
+
+}
+
+/* ========================= */
+/*         IMAGENES          */
+/* ========================= */
+
+.caja img{
+
+width:52px;
+
+height:52px;
+
+border-radius:14px;
+
+object-fit:cover;
+
+transition:0.4s;
+
+}
+
+/* ========================= */
+/*      HOVER IMAGENES       */
+/* ========================= */
+
+.caja:hover img{
+
+transform:
+scale(1.12)
+rotate(8deg);
+
+}
